@@ -1,0 +1,116 @@
+{
+  "schema_version": "agent-test-release/1.0",
+  "release_version": "v1.3.0",
+  "suite_version": "1.3",
+  "published_at": "2026-12-06",
+  "license": "CC-BY-4.0 for original data and figures",
+  "subsets": {
+    "retrieval_1000": {
+      "queries": 1000,
+      "grade2_qrels": 2570,
+      "id_prefix": "AT13-R",
+      "excluded_query_ids": [
+        "cog-r11-core-013",
+        "module-r11-core-017",
+        "pathway-r11-core-011"
+      ],
+      "source": "RAG 1.3-RRF frozen semantic retrieval suite"
+    },
+    "full_flow_100": {
+      "cases": 100,
+      "id_prefix": "AT13-F",
+      "source": "taxon-function v2 colloquial live test, 2026-10-15"
+    }
+  },
+  "raw_rankings_included": false,
+  "files": [
+    {
+      "path": "figures/agent_test_v1.3.0_performance.pdf",
+      "bytes": 49621,
+      "sha256": "8bdd008c50111b7044b98269fa829cc2430b8d2a25a7821ee056fafae1051aab"
+    },
+    {
+      "path": "figures/agent_test_v1.3.0_performance.png",
+      "bytes": 1216072,
+      "sha256": "73ccaeddbccde219ea0d44525d37031e1ca2a6308cbe944500429661f5fefc35"
+    },
+    {
+      "path": "figures/agent_test_v1.3.0_performance.svg",
+      "bytes": 53411,
+      "sha256": "9c4759c4892b12ef0f95b5229071c8874e64b8384367782015cb577c98748dbd"
+    },
+    {
+      "path": "figures/source_data.tsv",
+      "bytes": 402,
+      "sha256": "d5b3d7a334a252e6c17b36ded6d3861b010840baa5865bd438c155df74c17456"
+    },
+    {
+      "path": "full_flow_100/answer_key.jsonl",
+      "bytes": 46057,
+      "sha256": "bf56f5a701e5fab4a391ec10b3929476f78ec621e45562c8d60d438577f548a0",
+      "rows": 100
+    },
+    {
+      "path": "full_flow_100/examples.csv",
+      "bytes": 27368,
+      "sha256": "e01c7af34e901a23fff2e148fbda45c31d07b7aef48336855395fe9752906042",
+      "rows": 100
+    },
+    {
+      "path": "full_flow_100/results.csv",
+      "bytes": 19071,
+      "sha256": "dbb9584ef201c58dcf2d6a0a9b5236d7c5525252cc4e20749966e1037f478d1f",
+      "rows": 100
+    },
+    {
+      "path": "full_flow_100/summary.csv",
+      "bytes": 708,
+      "sha256": "100bb8e4da3696fb033b46b80bafd7e40be37596299564dd5bed48dce629aee4",
+      "rows": 19
+    },
+    {
+      "path": "full_flow_100/summary.json",
+      "bytes": 818,
+      "sha256": "9f317bfb8a4990b25a77c1c613a76c18729cc9e305f18075b696d6d690633b41"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3305,
+      "sha256": "bcd947ba7f0228de3ff5bdb90450f762172e61ea4458f0e5dec44e13665540b0"
+    },
+    {
+      "path": "retrieval_1000/examples.csv",
+      "bytes": 123482,
+      "sha256": "f90cdedbad90de393263400b796bcbc53d3bdfe2cb304616b4f7549304e8f978",
+      "rows": 1000
+    },
+    {
+      "path": "retrieval_1000/qrels.jsonl",
+      "bytes": 320684,
+      "sha256": "349f7ab6d242a0007a55527bea5f4b11a6159a3215adcb26025d98a8df40a8fb",
+      "rows": 2570
+    },
+    {
+      "path": "retrieval_1000/results.csv",
+      "bytes": 68536,
+      "sha256": "805e2ca8dae0266541831d768e22669164dad87066e2c16da219b71cbd50a8eb",
+      "rows": 1000
+    },
+    {
+      "path": "retrieval_1000/summary.csv",
+      "bytes": 445,
+      "sha256": "1947c5e686a00af0d301df67164ca578b8c946e9ce8132e78bbc97d624b284cd",
+      "rows": 6
+    },
+    {
+      "path": "retrieval_1000/summary.json",
+      "bytes": 1402,
+      "sha256": "49a357cf12d30207244e3fcb31f084659e7f2549d0354b662e03888c7e3bfc33"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 427,
+      "sha256": "b7b2a6882ae59d7e53597b3f33edf04bc22200662118302b52be83552ccd8163"
+    }
+  ]
+}

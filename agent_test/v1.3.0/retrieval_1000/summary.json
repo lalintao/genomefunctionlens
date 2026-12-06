@@ -1,0 +1,53 @@
+{
+  "query_count": 1000,
+  "positive_count": 2570,
+  "excluded_query_ids": [
+    "cog-r11-core-013",
+    "module-r11-core-017",
+    "pathway-r11-core-011"
+  ],
+  "metrics": {
+    "KEGG KO": {
+      "query_count": 192,
+      "bm25_recall20": 0.621313,
+      "dense_recall20": 0.742572,
+      "rrf_recall20": 0.800327,
+      "rerank_recall10": 0.792646
+    },
+    "COG": {
+      "query_count": 186,
+      "bm25_recall20": 0.6694960000000001,
+      "dense_recall20": 0.9185110000000001,
+      "rrf_recall20": 0.942346,
+      "rerank_recall10": 0.9342109999999999
+    },
+    "Pfam": {
+      "query_count": 181,
+      "bm25_recall20": 0.605292,
+      "dense_recall20": 0.7595099999999999,
+      "rrf_recall20": 0.836027,
+      "rerank_recall10": 0.802012
+    },
+    "Module": {
+      "query_count": 226,
+      "bm25_recall20": 0.660707,
+      "dense_recall20": 0.851097,
+      "rrf_recall20": 0.8983140000000001,
+      "rerank_recall10": 0.86494
+    },
+    "Pathway": {
+      "query_count": 215,
+      "bm25_recall20": 0.7402160000000001,
+      "dense_recall20": 0.948866,
+      "rrf_recall20": 0.973696,
+      "rerank_recall10": 0.967489
+    },
+    "总体": {
+      "query_count": 1000,
+      "bm25_recall20": 0.661843,
+      "dense_recall20": 0.8472419999999999,
+      "rrf_recall20": 0.8926229999999999,
+      "rerank_recall10": 0.874602
+    }
+  }
+}

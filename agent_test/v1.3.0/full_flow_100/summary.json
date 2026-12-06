@@ -1,0 +1,28 @@
+{
+  "runs": 100,
+  "distinct_cases": 100,
+  "macro": {
+    "taxon_precision": 0.965,
+    "taxon_recall": 0.965,
+    "annotation_precision": 0.9534920634920635,
+    "annotation_recall": 0.9583333333333335,
+    "joint_precision": 0.9484920634920635,
+    "joint_recall": 0.9533333333333335
+  },
+  "micro": {
+    "taxon_precision": 0.9906542056074766,
+    "taxon_recall": 0.9636363636363636,
+    "annotation_precision": 0.9478260869565217,
+    "annotation_recall": 0.956140350877193,
+    "joint_precision": 0.9486166007905138,
+    "joint_recall": 0.9561752988047809
+  },
+  "both_sets_exact": 92,
+  "query_ready": 97,
+  "clarification_runs": 3,
+  "error_runs": 3,
+  "suite_complete": true,
+  "technical_error_runs": 0,
+  "semantic_clarification_runs": 1,
+  "input_authorization_error_runs": 2
+}

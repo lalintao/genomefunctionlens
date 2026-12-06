@@ -1,0 +1,12 @@
+{
+  "latest": "v1.3.0",
+  "versions": [
+    {
+      "version": "v1.3.0",
+      "path": "v1.3.0",
+      "published_at": "2026-12-06",
+      "retrieval_examples": 1000,
+      "full_flow_examples": 100
+    }
+  ]
+}
